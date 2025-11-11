@@ -1,0 +1,57 @@
+.col {
+    background-color: #7431F9;
+    padding: 0.5rem 1rem;
+}
+
+.col a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.col a:hover {
+    color: #FFD700; /* Optional: gold color on hover */
+    text-decoration: underline;
+}
+
+.navi {
+    cursor: pointer;
+}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;400&display=swap');
+
+.navbar {
+    background-color: #ff4d6d; /* vibrant pink/red */
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.brand {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.brand-staff {
+    color: white;
+}
+
+.brand-track {
+    color: #006400; /* dark green */
+}
+
+.tagline {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    color: #fff8f8;
+    font-weight: 400;
+    margin-top: 0.2rem;
+    letter-spacing: 0.5px;
+}

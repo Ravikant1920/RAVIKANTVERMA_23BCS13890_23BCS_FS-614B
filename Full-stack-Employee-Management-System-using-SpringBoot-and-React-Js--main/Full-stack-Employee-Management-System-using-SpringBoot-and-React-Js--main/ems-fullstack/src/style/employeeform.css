@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:200i,400&display=swap');
+
+.st-ba {
+    background-color: #2B4056;
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-top {
+    width: 25rem;
+    padding: 2rem;
+    margin-top: 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    background-color: #fff;
+}
+
+.title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #2B4056;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
